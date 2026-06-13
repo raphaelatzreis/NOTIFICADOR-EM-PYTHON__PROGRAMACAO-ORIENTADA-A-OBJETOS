@@ -1,0 +1,15 @@
+# Variáveis de ambiente / senhas
+.env
+
+# Banco de dados local
+*.db
+
+# Arquivos de log
+log.txt
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações locais do VS Code
+.vscode/
